@@ -1,0 +1,13 @@
+def arrayTotalSum(a):
+    #calculating length of array
+    length = len(a)
+    #if array length is 1 just return the element 
+    if length == 1:
+        return a[0]
+    #return current element and recieved sum 
+    return a[0] + arrayTotalSum(a[1:])
+
+a = [1,2,3,6]
+
+#displaying result
+print("Array total sum: ", arrayTotalSum(a))
